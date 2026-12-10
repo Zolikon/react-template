@@ -1,11 +1,14 @@
 @import "tailwindcss";
 
-body {
-    width: 100vw;
-    height: 100vh;
-}
+@theme {
+  --animate-pop: pop 400ms ease-out;
 
-#root {
-    width: 100%;
-    height: 100%;
+  @keyframes pop {
+    from {
+      transform: scale(1.25);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
 }

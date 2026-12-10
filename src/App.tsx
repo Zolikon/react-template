@@ -1,7 +1,12 @@
+import { Game } from './components/Game.tsx';
+import { GameProvider } from './game/GameProvider.tsx';
+
 function App() {
-  return <div>
-    Hello world
-  </div>;
+  return (
+    <GameProvider>
+      <Game />
+    </GameProvider>
+  );
 }
 
-export default App
+export default App;
